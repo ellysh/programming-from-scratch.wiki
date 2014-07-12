@@ -23,6 +23,11 @@
 [algolist.manual.ru - ресурс по алгоритмам и структурам данных](http://algolist.manual.ru)
 
 ### Задачки по программированию
+http://www.codingame.com/cg
+http://www.topcoder.com
+http://www.kaggle.com/competitions
+http://codility.com	
+http://codeforces.ru
 
 ### Книги по программированию
 
