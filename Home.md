@@ -58,7 +58,3 @@ www.vk.com/proglib<br/>
 www.itbookz.ru<br/>
 [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)<br/>
 [Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)
-
-### Прохождение интервью
-
-### Англоязычные ресурсы
