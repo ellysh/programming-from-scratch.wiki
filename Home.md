@@ -51,7 +51,7 @@ www.topcoder.com<br/>
 www.kaggle.com/competitions<br/>
 www.codility.com<br/>
 www.codeforces.ru<br/>
-wwww.openhatch.org
+www.openhatch.org
 
 ### Книги по программированию
 [Бесплатне книги по программированию на github.com](www.github.com/vhf/free-programming-books)<br/>
