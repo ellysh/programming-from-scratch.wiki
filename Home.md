@@ -20,8 +20,8 @@
 
 ### Алгоритмы и структуры данных
 
-[algolist.manual.ru - алгоритмы, структуры данных, задачи, примеры](http://algolist.manual.ru)<br/>
-[kvodo.ru - алгоритмы, структуры данных, задачи, лекции по С++ и Pascal](http://kvodo.ru)
+wwww.algolist.manual.ru<br/>
+www.kvodo.ru
 
 ### Онлайн курсы
 #### Русскоязычные
