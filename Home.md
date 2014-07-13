@@ -50,7 +50,8 @@ www.codingame.com/cg<br/>
 www.topcoder.com<br/>
 www.kaggle.com/competitions<br/>
 www.codility.com<br/>
-www.codeforces.ru
+www.codeforces.ru<br/>
+wwww.openhatch.org
 
 ### Книги по программированию
 www.github.com/vhf/free-programming-books<br/>
