@@ -28,13 +28,13 @@
 htmlacademy.ru<br/>
 
 #### Англоязычные
-http://codecademy.com<br/>
+www.codecademy.com<br/>
 www.khanacademy.org<br/>
 www.udacity.com<br/>
-coursera.com<br/>
-edx.org<br/>
-hackety.com<br/>
-bluej.org<br/>
+www.coursera.com<br/>
+www.edx.org<br/>
+www.hackety.com<br/>
+www.bluej.org<br/>
 ocw.mit.edu
 
 ### Задачки по программированию
