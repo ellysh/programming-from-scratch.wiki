@@ -1,0 +1,1 @@
+[autoitguide.blogspot.ru](http://autoitguide.blogspot.ru/2013/08/autoit-urok-1-script-hello-world.html) - краткий курс по основам AutoIt<br/>
