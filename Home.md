@@ -28,7 +28,7 @@
 htmlacademy.ru<br/>
 
 #### Англоязычные
-codecademy.com<br/>
+http://codecademy.com<br/>
 www.khanacademy.org<br/>
 www.udacity.com<br/>
 coursera.com<br/>
