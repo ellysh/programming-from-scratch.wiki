@@ -57,6 +57,7 @@ www.github.com/vhf/free-programming-books<br/>
 www.vk.com/proglib<br/>
 www.itbookz.ru<br/>
 [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)
+[Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)
 
 ### Прохождение интервью
 
