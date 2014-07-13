@@ -20,7 +20,7 @@
 
 ### Алгоритмы и структуры данных
 
-wwww.algolist.manual.ru<br/>
+www.algolist.manual.ru<br/>
 www.kvodo.ru
 
 ### Онлайн курсы
