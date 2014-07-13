@@ -57,5 +57,5 @@ www.github.com/vhf/free-programming-books<br/>
 www.vk.com/proglib<br/>
 www.itbookz.ru<br/>
 [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)<br/>
-[Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)
+[Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)<br/>
 [What is the single most influential book every programmer should read?](http://stackoverflow.com/questions/1711/what-is-the-single-most-influential-book-every-programmer-should-read)
