@@ -28,10 +28,12 @@
 www.intuit.ru<br/>
 www.uniweb.ru<br/>
 www.htmlacademy.ru<br/>
+www.lektorium.tv<br/>
 www.universarium.org<br/>
 www.universitetbezgraniz.ru<br/>
 [online.mipt.ru](http://online.mipt.ru)<br/>
 [fdp.hse.ru/ischool](http://fdp.hse.ru/ischool)
+
 
 #### Англоязычные
 www.codecademy.com<br/>
