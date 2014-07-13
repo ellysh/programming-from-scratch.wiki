@@ -53,6 +53,9 @@ www.codility.com<br/>
 www.codeforces.ru
 
 ### Книги по программированию
+www.github.com/vhf/free-programming-books
+www.vk.com/proglib
+www.rutracker.org
 
 ### Прохождение интервью
 
