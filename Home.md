@@ -18,9 +18,10 @@
 [[ PHP ]]<br/>
 [[ Visual Basic ]]
 
-### Алгоритмы
+### Алгоритмы и структуры данных
 
-[algolist.manual.ru - ресурс по алгоритмам и структурам данных](http://algolist.manual.ru)
+[algolist.manual.ru - алгоритмы, структуры данных, задачи, примеры](http://algolist.manual.ru)
+[kvodo.ru - алгоритмы, структуры данных, задачи, лекции по С++ и Pascal](http://kvodo.ru)
 
 ### Задачки по программированию
 http://www.codingame.com/cg<br/>
