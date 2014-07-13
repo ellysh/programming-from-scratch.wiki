@@ -1,1 +1,1 @@
-[wwww.javascript.ru](wwww.javascript.ru) - ресурс полностью посвященный JavaScript, учебник, примеры, книги
+[wwww.javascript.ru](wwww.javascript.ru) - ресурс посвященный JavaScript, учебник, примеры, книги
