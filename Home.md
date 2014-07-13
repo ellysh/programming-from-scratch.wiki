@@ -23,6 +23,10 @@
 [algolist.manual.ru - алгоритмы, структуры данных, задачи, примеры](http://algolist.manual.ru)<br/>
 [kvodo.ru - алгоритмы, структуры данных, задачи, лекции по С++ и Pascal](http://kvodo.ru)
 
+### Онлайн курсы
+# Рускоязычные
+# Англоязычные
+
 ### Задачки по программированию
 http://www.codingame.com/cg<br/>
 http://www.topcoder.com<br/>
