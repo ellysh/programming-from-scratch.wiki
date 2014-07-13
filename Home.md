@@ -55,7 +55,8 @@ www.codeforces.ru
 ### Книги по программированию
 www.github.com/vhf/free-programming-books<br/>
 www.vk.com/proglib<br/>
-www.itbookz.ru
+www.itbookz.ru<br/>
+[Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)
 
 ### Прохождение интервью
 
