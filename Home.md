@@ -41,8 +41,8 @@ www.bluej.org<br/>
 www.codingame.com/cg<br/>
 www.topcoder.com<br/>
 www.kaggle.com/competitions<br/>
-codility.com<br/>
-codeforces.ru
+www.codility.com<br/>
+www.codeforces.ru
 
 ### Книги по программированию
 
