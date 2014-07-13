@@ -24,15 +24,25 @@
 [kvodo.ru - алгоритмы, структуры данных, задачи, лекции по С++ и Pascal](http://kvodo.ru)
 
 ### Онлайн курсы
-#### Рускоязычные
+#### Русскоязычные
+htmlacademy.ru<br/>
+
 #### Англоязычные
+codecademy.com<br/>
+www.khanacademy.org<br/>
+www.udacity.com<br/>
+coursera.com<br/>
+edx.org<br/>
+hackety.com<br/>
+bluej.org<br/>
+ocw.mit.edu
 
 ### Задачки по программированию
-http://www.codingame.com/cg<br/>
-http://www.topcoder.com<br/>
-http://www.kaggle.com/competitions<br/>
-http://codility.com<br/>
-http://codeforces.ru
+www.codingame.com/cg<br/>
+www.topcoder.com<br/>
+www.kaggle.com/competitions<br/>
+codility.com<br/>
+codeforces.ru
 
 ### Книги по программированию
 
