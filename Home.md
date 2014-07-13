@@ -55,8 +55,7 @@ www.codeforces.ru
 ### Книги по программированию
 www.github.com/vhf/free-programming-books<br/>
 www.vk.com/proglib<br/>
-www.rutracker.org<br/>
-wwww.flibusta.net
+www.itbookz.ru
 
 ### Прохождение интервью
 
