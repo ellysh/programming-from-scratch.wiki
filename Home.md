@@ -35,7 +35,7 @@ www.coursera.com<br/>
 www.edx.org<br/>
 www.hackety.com<br/>
 www.bluej.org<br/>
-ocw.mit.edu
+[ocw.mit.edu](http://ocw.mit.edu)
 
 ### Задачки по программированию
 www.codingame.com/cg<br/>
