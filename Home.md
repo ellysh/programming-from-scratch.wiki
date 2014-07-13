@@ -56,7 +56,7 @@ wwww.openhatch.org
 ### Книги по программированию
 [Бесплатне книги по программированию на github.com](www.github.com/vhf/free-programming-books)<br/>
 [Книги по программированию ВКонтакте](www.vk.com/proglib)<br/>
-[Сайт посвященный ИТ литературе](www.itbookz.ru)<br/>
+[Сайт посвященный ИТ литературе itbookz.ru](www.itbookz.ru)<br/>
 [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)<br/>
 [Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)<br/>
 [Список хороших книг по программированию](http://habrahabr.ru/post/135897/)
