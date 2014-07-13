@@ -25,7 +25,8 @@
 
 ### Онлайн курсы
 #### Русскоязычные
-www.htmlacademy.ru<br/>
+www.intuit.ru<br/>
+www.htmlacademy.ru
 
 #### Англоязычные
 www.codecademy.com<br/>
