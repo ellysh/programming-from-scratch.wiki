@@ -26,7 +26,12 @@
 ### Онлайн курсы
 #### Русскоязычные
 www.intuit.ru<br/>
-www.htmlacademy.ru
+www.uniweb.ru<br/>
+www.htmlacademy.ru<br/>
+wwww.universarium.org<br/>
+wwww.universitetbezgraniz.ru<br/>
+[online.mipt.ru](http://online.mipt.ru)<br/>
+[fdp.hse.ru/ischool](http://fdp.hse.ru/ischool)
 
 #### Англоязычные
 www.codecademy.com<br/>
