@@ -48,6 +48,7 @@ www.bluej.org<br/>
 
 ### Задачки по программированию
 www.e-olimp.com<br/>
+www.programmr.com<br/>
 www.codingame.com/cg<br/>
 www.topcoder.com<br/>
 www.kaggle.com/competitions<br/>
