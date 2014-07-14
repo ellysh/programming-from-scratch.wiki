@@ -1,2 +1,2 @@
-[khpi-iip.mipk.kharkiv.edu](http://khpi-iip.mipk.kharkiv.edu/library/extent/os/ruprog/index.html) - ресурс посвященный системному программиованию на языке C под Unix
+[khpi-iip.mipk.kharkiv.edu](http://khpi-iip.mipk.kharkiv.edu/library/extent/os/ruprog/index.html) - ресурс посвященный системному программиованию на языке C под Unix<br/>
 [freesource.info](http://freesource.info/wiki/Pravil%27nyjjPut%27Programmista?v=1agm&search=%CF%F0%E0%E2%E8%EB%FC%ED%FB%E9%20%EF%F3%F2%FC) - ресурс по программированию в ОС Linux с использованием языков C, Bash и стандартных сборочных утилит.
