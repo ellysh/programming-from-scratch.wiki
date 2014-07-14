@@ -47,6 +47,7 @@ www.bluej.org<br/>
 [Обзор англоязычных онлайн курсов](http://lifehacker.ru/2014/06/14/xotite-nauchitsya-kodit-nachnite-zdes/)
 
 ### Задачки по программированию
+www.e-olimp.com<br/>
 www.codingame.com/cg<br/>
 www.topcoder.com<br/>
 www.kaggle.com/competitions<br/>
