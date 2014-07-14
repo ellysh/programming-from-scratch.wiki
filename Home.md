@@ -66,3 +66,8 @@ www.pythonchallenge.com
 [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)<br/>
 [Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)<br/>
 [Список хороших книг по программированию](http://habrahabr.ru/post/135897/)
+
+### Форумы
+www.stackoverflow.com
+www.toster.ru
+www.hashcode.ru
