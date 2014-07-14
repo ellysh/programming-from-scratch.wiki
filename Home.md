@@ -53,6 +53,12 @@ www.codility.com<br/>
 www.codeforces.ru<br/>
 www.openhatch.org
 
+### Игры для программистов
+[Untrusted](http://alexnisnevich.github.io/untrusted/)
+www.pythonchallenge.com<br/>
+www.checkio.org<br/>
+www.ceebot.com
+
 ### Книги по программированию
 [Бесплатне книги по программированию на github.com](www.github.com/vhf/free-programming-books)<br/>
 [Книги по программированию ВКонтакте](www.vk.com/proglib)<br/>
