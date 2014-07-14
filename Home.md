@@ -61,7 +61,7 @@ www.pythonchallenge.com
 
 ### Книги по программированию
 [Бесплатне книги по программированию на github.com](www.github.com/vhf/free-programming-books)<br/>
-[Книги по программированию ВКонтакте](www.vk.com/proglib)<br/>
+[Книги по программированию ВКонтакте](http://vk.com/proglib)<br/>
 [Сайт посвященный ИТ литературе itbookz.ru](www.itbookz.ru)<br/>
 [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html)<br/>
 [Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)<br/>
