@@ -68,6 +68,6 @@ www.pythonchallenge.com
 [Список хороших книг по программированию](http://habrahabr.ru/post/135897/)
 
 ### Форумы
-www.stackoverflow.com
-www.toster.ru
+www.stackoverflow.com<br/>
+www.toster.ru<br/>
 www.hashcode.ru
