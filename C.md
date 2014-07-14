@@ -1,1 +1,1 @@
- 
+[khpi-iip.mipk.kharkiv.edu](http://khpi-iip.mipk.kharkiv.edu/library/extent/os/ruprog/index.html) - ресурс посвященный системному программиованию на языке C под Unix
