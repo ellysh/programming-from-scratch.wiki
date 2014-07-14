@@ -3,3 +3,4 @@
 [iguania.ru](http://iguania.ru/) - основы программирования, алгоритмы<br/>
 [kufas.ru](http://kufas.ru/index.htm) - основы программирования на C++, Java, Pascal<br/>
 [2programmer.ru](http://2programmer.ru/) - программирование на C, C++, Java, лекции
+[www.cplusplus.com](www.cplusplus.com) - англоязычный ресурс с подробной информацией по C++ и его стандартным библиотекам
