@@ -43,7 +43,7 @@ www.coursera.com<br/>
 www.edx.org<br/>
 www.hackety.com<br/>
 www.bluej.org<br/>
-[ocw.mit.edu](http://ocw.mit.edu)
+[ocw.mit.edu](http://ocw.mit.edu)<br/>
 [Обзор англоязычных онлайн курсов](http://lifehacker.ru/2014/06/14/xotite-nauchitsya-kodit-nachnite-zdes/)
 
 ### Задачки по программированию
