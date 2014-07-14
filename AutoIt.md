@@ -1,1 +1,2 @@
 [autoitguide.blogspot.ru](http://autoitguide.blogspot.ru/2013/08/autoit-urok-1-script-hello-world.html) - краткий курс по основам AutoIt<br/>
+[www.script-coding.com](http://www.script-coding.com/AutoIT.html) - обзор языка AutoIt, примеры несложных программ
