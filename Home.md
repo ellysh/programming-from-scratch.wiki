@@ -56,7 +56,6 @@ www.openhatch.org
 ### Игры для программистов
 [Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
 www.checkio.org<br/>
-www.ceebot.com<br/>
 www.pythonchallenge.com
 
 ### Книги по программированию
