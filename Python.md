@@ -1,0 +1,1 @@
+[pythonworld.ru](http://pythonworld.ru/) - ресурс по Python для начинающих
