@@ -13,6 +13,7 @@
 [[ C# ]]<br/>
 [[ Java ]]<br/>
 [[ JavaScript ]]<br/>
+[[ Pascal ]]<br/>
 [[ Python ]]<br/>
 [[ Perl ]]<br/>
 [[ PHP ]]<br/>
