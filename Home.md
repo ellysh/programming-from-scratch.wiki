@@ -59,10 +59,11 @@ www.codeforces.ru<br/>
 www.openhatch.org
 
 ### Игры для программистов
-[Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
-www.checkio.org<br/>
 www.codecombat.com
 www.bitsquest.bitbucket.org
+www.bloc.io/ruby-warrior<br/>
+[Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
+www.checkio.org<br/>
 
 ### Книги по программированию
 [Бесплатне книги по программированию на github.com](http://www.github.com/vhf/free-programming-books)<br/>
