@@ -28,6 +28,7 @@ www.kvodo.ru
 #### Русскоязычные
 www.hexlet.org<br/>
 www.intuit.ru<br/>
+www.informatics.msk.ru<br/>
 www.uniweb.ru<br/>
 www.htmlacademy.ru<br/>
 www.lektorium.tv<br/>
