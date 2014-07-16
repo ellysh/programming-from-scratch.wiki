@@ -60,7 +60,7 @@ www.openhatch.org
 
 ### Игры для программистов
 www.codecombat.com<br/>
-www.bitsquest.bitbucket.org<br/>
+[bitsquest.bitbucket.org](http://bitsquest.bitbucket.org)<br/>
 www.bloc.io/ruby-warrior<br/>
 [Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
 www.checkio.org<br/>
