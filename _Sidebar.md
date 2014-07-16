@@ -1,1 +1,1 @@
-![ВКонтакте](https://github.com/ellysh/programming-from-scratch/blob/master/images/vk.jpeg)[Группа проекта ВКонтакте](https://vk.com/programming_from_scratch)
+[Мы ВКонтакте](https://vk.com/programming_from_scratch)
