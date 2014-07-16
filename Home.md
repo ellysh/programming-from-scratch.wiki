@@ -59,8 +59,8 @@ www.codeforces.ru<br/>
 www.openhatch.org
 
 ### Игры для программистов
-www.codecombat.com
-www.bitsquest.bitbucket.org
+www.codecombat.com<br/>
+www.bitsquest.bitbucket.org<br/>
 www.bloc.io/ruby-warrior<br/>
 [Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
 www.checkio.org<br/>
