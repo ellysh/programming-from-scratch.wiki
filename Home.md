@@ -26,6 +26,7 @@ www.kvodo.ru
 
 ### Онлайн курсы
 #### Русскоязычные
+www.hexlet.org<br/>
 www.intuit.ru<br/>
 www.uniweb.ru<br/>
 www.htmlacademy.ru<br/>
