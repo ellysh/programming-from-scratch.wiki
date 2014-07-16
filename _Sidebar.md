@@ -1,1 +1,1 @@
-[![Вконтакте](https://github.com/ellysh/programming-from-scratch/raw/master/images/vk.jpeg)](https://vk.com/programming_from_scratch)
+[![Вконтакте](https://github.com/ellysh/programming-from-scratch/raw/f7fa403df9e29e344f0f42d155d8f43366a541c5/images/vk.jpeg)](https://vk.com/programming_from_scratch)
