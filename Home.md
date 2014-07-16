@@ -60,7 +60,7 @@ www.openhatch.org
 ### Игры для программистов
 [Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
 www.checkio.org<br/>
-www.pythonchallenge.com
+www.codecombat.com
 
 ### Книги по программированию
 [Бесплатне книги по программированию на github.com](http://www.github.com/vhf/free-programming-books)<br/>
