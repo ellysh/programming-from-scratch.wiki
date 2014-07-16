@@ -1,1 +1,1 @@
-[Мы ВКонтакте](https://vk.com/programming_from_scratch)
+[ВКонтакте](https://vk.com/programming_from_scratch)
