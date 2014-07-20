@@ -29,5 +29,5 @@
 ### [[ Форумы ]]
 [Stack Overflow](http://stackoverflow.com/), [Форум программистов](http://programmersforum.ru/), [CyberForum](http://www.cyberforum.ru/), [`ещё`](Форумы) 
 
-### [[ Английский ]]
-[LinguaLeo](http://lingualeo.com/ru), [ESLpod](http://www.eslpod.com/website/index_new.html), [`ещё`](Английский) 
+### [[ Английский язык ]]
+[LinguaLeo](http://lingualeo.com/ru), [ESLpod](http://www.eslpod.com/website/index_new.html), [`ещё`](Английский язык) 
