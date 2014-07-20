@@ -9,30 +9,6 @@
 ### [[ Основы языков программирования ]]
 ### [[ Алгоритмы и структуры данных ]]
 ### [[ Онлайн курсы ]]
-#### Русскоязычные
-www.hexlet.org<br/>
-www.intuit.ru<br/>
-www.informatics.msk.ru<br/>
-www.uniweb.ru<br/>
-www.htmlacademy.ru<br/>
-www.lektorium.tv<br/>
-www.universarium.org<br/>
-www.universitetbezgraniz.ru<br/>
-[online.mipt.ru](http://online.mipt.ru)<br/>
-[fdp.hse.ru/ischool](http://fdp.hse.ru/ischool)
-
-
-#### Англоязычные
-www.codecademy.com<br/>
-www.khanacademy.org<br/>
-www.udacity.com<br/>
-www.coursera.com<br/>
-www.edx.org<br/>
-www.hackety.com<br/>
-www.bluej.org<br/>
-[ocw.mit.edu](http://ocw.mit.edu)<br/>
-[Обзор англоязычных онлайн курсов](http://lifehacker.ru/2014/06/14/xotite-nauchitsya-kodit-nachnite-zdes/)
-
 ### [[ Задачки по программированию ]]
 www.e-olimp.com<br/>
 www.programmr.com<br/>
