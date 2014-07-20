@@ -7,18 +7,6 @@
 [[ Какой язык программирования выбрать? ]]
 
 ### [[ Основы языков программирования ]]
-[[ AutoIt ]]<br/>
-[[ C ]]<br/>
-[[ C++ | Cpp ]]<br/>
-[[ C# ]]<br/>
-[[ Java ]]<br/>
-[[ JavaScript ]]<br/>
-[[ Pascal ]]<br/>
-[[ Python ]]<br/>
-[[ Perl ]]<br/>
-[[ PHP ]]<br/>
-[[ Visual Basic ]]
-
 ### [[ Алгоритмы и структуры данных ]]
 
 www.algolist.manual.ru<br/>
