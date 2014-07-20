@@ -11,6 +11,8 @@
 [CodeCombat](http://codecombat.com/), [Ruby Warrior](https://www.bloc.io/ruby-warrior#/), [Untrusted](http://alexnisnevich.github.io/untrusted/), [`ещё`](Игры для программистов)
 
 ### [[ Основы языков программирования ]]
+[[ AutoIt ]], [[ C ]], [[ C++ | Cpp ]], [[ Java ]], [[ Python ]], [[ JavaScript ]], [`ещё`](Основы языков программирования)
+
 ### [[ Онлайн курсы ]]
 ### [[ Книги по программированию ]]
 ### [[ Алгоритмы и структуры данных ]]
