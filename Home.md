@@ -27,4 +27,6 @@
 [Programmr](http://www.programmr.com/), [CodinGame](http://www.codingame.com/cg/), [E-Olimp](http://www.e-olimp.com/), [`ещё`](Задачки по программированию) 
 
 ### [[ Форумы ]]
+[Stack Overflow](http://stackoverflow.com/), [Форум программистов](http://programmersforum.ru/), [CyberForum](http://www.cyberforum.ru/),
+
 ### [[ Английский ]]
