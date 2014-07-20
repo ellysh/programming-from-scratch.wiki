@@ -10,14 +10,6 @@
 ### [[ Алгоритмы и структуры данных ]]
 ### [[ Онлайн курсы ]]
 ### [[ Задачки по программированию ]]
-www.e-olimp.com<br/>
-www.programmr.com<br/>
-www.codingame.com/cg<br/>
-www.topcoder.com<br/>
-www.kaggle.com/competitions<br/>
-www.codility.com<br/>
-www.codeforces.ru<br/>
-www.openhatch.org
 
 ### [[ Игры для программистов ]]
 www.codecombat.com<br/>
