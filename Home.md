@@ -14,9 +14,10 @@
 [[ AutoIt ]], [[ C ]], [[ C++ | Cpp ]], [[ Java ]], [[ Python ]], [[ JavaScript ]], [`ещё`](Основы языков программирования)
 
 ### [[ Онлайн курсы ]]
-[Hexlet](https://hexlet.org/), [Дистанционная подготовка по информатике](http://www.informatics.msk.ru/), [HTML Academy](http://htmlacademy.ru/), [CodeCademy](http://www.codecademy.com/), [Coursera](https://www.coursera.org/) [`ещё`](Онлайн курсы)
+[Hexlet](https://hexlet.org/), [Дистанционная подготовка по информатике](http://www.informatics.msk.ru/), [HTML Academy](http://htmlacademy.ru/), [CodeCademy](http://www.codecademy.com/), [Coursera](https://www.coursera.org/), [`ещё`](Онлайн курсы)
 
 ### [[ Книги по программированию ]]
+[Библиотека программиста](https://vk.com/proglib), [ITbookz](http://www.itbookz.ru/), [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html), [Бесплатне книги по программированию](http://www.github.com/vhf/free-programming-books), [`ещё`](Книги по программированию) 
 ### [[ Алгоритмы и структуры данных ]]
 ### [[ Задачки по программированию ]]
 ### [[ Форумы ]]
