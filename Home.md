@@ -23,5 +23,8 @@
 [AlgoList](www.algolist.manual.ru), [Kvodo](http://kvodo.ru/), [`ещё`](Алгоритмы и структуры данных) 
 
 ### [[ Задачки по программированию ]]
+
+[Programmr](http://www.programmr.com/), [CodinGame](http://www.codingame.com/cg/), [E-Olimp](http://www.e-olimp.com/), [`ещё`](Задачки по программированию) 
+
 ### [[ Форумы ]]
 ### [[ Английский ]]
