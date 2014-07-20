@@ -7,16 +7,10 @@
 [[ Какой язык программирования выбрать? ]]
 
 ### [[ Основы языков программирования ]]
-### [[ Алгоритмы и структуры данных ]]
 ### [[ Онлайн курсы ]]
-### [[ Задачки по программированию ]]
-
 ### [[ Игры для программистов ]]
-www.codecombat.com<br/>
-[bitsquest.bitbucket.org](http://bitsquest.bitbucket.org)<br/>
-www.bloc.io/ruby-warrior<br/>
-[Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
-www.checkio.org<br/>
+### [[ Алгоритмы и структуры данных ]]
+### [[ Задачки по программированию ]]
 
 ### [[ Книги по программированию ]]
 [Бесплатне книги по программированию на github.com](http://www.github.com/vhf/free-programming-books)<br/>
