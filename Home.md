@@ -7,6 +7,9 @@
 [[ Какой язык программирования выбрать? ]]
 
 ### [[ Игры для программистов ]]
+
+[CodeCombat](http://codecombat.com/), [Ruby Warrior](https://www.bloc.io/ruby-warrior#/), [Untrusted](http://alexnisnevich.github.io/untrusted/), [`еще`](Игры для программистов)
+
 ### [[ Основы языков программирования ]]
 ### [[ Онлайн курсы ]]
 ### [[ Книги по программированию ]]
