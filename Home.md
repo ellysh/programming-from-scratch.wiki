@@ -18,7 +18,10 @@
 
 ### [[ Книги по программированию ]]
 [Библиотека программиста](https://vk.com/proglib), [ITbookz](http://www.itbookz.ru/), [Подборка книг по C++](http://alenacpp.blogspot.ru/2006/09/blog-post_19.html), [Бесплатне книги по программированию](http://www.github.com/vhf/free-programming-books), [`ещё`](Книги по программированию) 
+
 ### [[ Алгоритмы и структуры данных ]]
+[AlgoList](www.algolist.manual.ru), [Kvodo](http://kvodo.ru/), [`ещё`](Алгоритмы и структуры данных) 
+
 ### [[ Задачки по программированию ]]
 ### [[ Форумы ]]
 ### [[ Английский ]]
