@@ -19,12 +19,12 @@
 [[ PHP ]]<br/>
 [[ Visual Basic ]]
 
-### Алгоритмы и структуры данных
+### [[ Алгоритмы и структуры данных ]]
 
 www.algolist.manual.ru<br/>
 www.kvodo.ru
 
-### Онлайн курсы
+### [[ Онлайн курсы ]]
 #### Русскоязычные
 www.hexlet.org<br/>
 www.intuit.ru<br/>
@@ -49,7 +49,7 @@ www.bluej.org<br/>
 [ocw.mit.edu](http://ocw.mit.edu)<br/>
 [Обзор англоязычных онлайн курсов](http://lifehacker.ru/2014/06/14/xotite-nauchitsya-kodit-nachnite-zdes/)
 
-### Задачки по программированию
+### [[ Задачки по программированию ]]
 www.e-olimp.com<br/>
 www.programmr.com<br/>
 www.codingame.com/cg<br/>
@@ -59,14 +59,14 @@ www.codility.com<br/>
 www.codeforces.ru<br/>
 www.openhatch.org
 
-### Игры для программистов
+### [[ Игры для программистов ]]
 www.codecombat.com<br/>
 [bitsquest.bitbucket.org](http://bitsquest.bitbucket.org)<br/>
 www.bloc.io/ruby-warrior<br/>
 [Untrusted](http://alexnisnevich.github.io/untrusted/)<br/>
 www.checkio.org<br/>
 
-### Книги по программированию
+### [[ Книги по программированию ]]
 [Бесплатне книги по программированию на github.com](http://www.github.com/vhf/free-programming-books)<br/>
 [Книги по программированию ВКонтакте](http://vk.com/proglib)<br/>
 [Сайт посвященный ИТ литературе itbookz.ru](http://www.itbookz.ru)<br/>
@@ -74,7 +74,7 @@ www.checkio.org<br/>
 [Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)<br/>
 [Список хороших книг по программированию](http://habrahabr.ru/post/135897/)
 
-### Форумы
+### [[ Форумы и блоги ]]
 www.stackoverflow.com<br/>
 www.toster.ru<br/>
 www.hashcode.ru
