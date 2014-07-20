@@ -74,7 +74,7 @@ www.checkio.org<br/>
 [Книги по олимпиадной информатике](http://zvn.uriit.ru/Collection/Books)<br/>
 [Список хороших книг по программированию](http://habrahabr.ru/post/135897/)
 
-### [[ Форумы и блоги ]]
+### [[ Форумы ]]
 www.stackoverflow.com<br/>
 www.toster.ru<br/>
 www.hashcode.ru
