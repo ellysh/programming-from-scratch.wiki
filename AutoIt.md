@@ -19,3 +19,4 @@
 [AutoIt Localization](http://www.autoitscript.com/site/autoit/documentation-localization/) - документация переведенная на русский в формате CHM<br/>
 [AutoIt Docs](http://www.autoitscript.com/autoit3/docs/) - официальная документация на английском<br/>
 [AutoIt Functions](http://www.autoitscript.com/autoit3/docs/functions.htm) - полный перечень доступных функций<br/>
+[Русское сообщество AutoIt](http://autoit-script.ru/) - форум посвященный разработке на AutoIt
