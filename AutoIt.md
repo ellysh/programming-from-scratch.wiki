@@ -14,7 +14,7 @@
 
 ***
 
-[AutoIt Guide](http://autoitguide.blogspot.ru/2013/08/autoit-urok-1-script-hello-world.html) - краткий курс по основам AutoIt<br/>
+[AutoIt Guide](http://autoitguide.blogspot.ru/2013/08/autoit-script-skachivanie-i-ustanovka.html) - краткий курс по основам AutoIt<br/>
 [Разработка скриптов](http://www.script-coding.com/AutoIT.html) - обзор языка AutoIt, примеры несложных программ<br/>
 [AutoIt Localization](http://www.autoitscript.com/site/autoit/documentation-localization/) - документация переведенная на русский в формате CHM<br/>
 [AutoIt Docs](http://www.autoitscript.com/autoit3/docs/) - официальная документация на английском<br/>
