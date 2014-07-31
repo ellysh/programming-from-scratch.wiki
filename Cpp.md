@@ -1,4 +1,4 @@
-[code-live.ru](http://code-live.ru/) - ресурс посвященный C++, примеры программ, форум<br/>
+[**Code-Live.ru**](http://code-live.ru/) - ресурс посвященный C++, примеры программ, форум<br/>
 [**CppStudio**](http://cppstudio.com/) - основы программирвоания на С и C++ для начинающих<br/>
 [**Iguania**](http://iguania.ru/) - основы программирования, алгоритмы<br/>
 [**Kufas**](http://kufas.ru/index.htm) - основы программирования на C++, Java, Pascal<br/>
