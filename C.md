@@ -1,3 +1,4 @@
 [**Национальный Технический Университет Украины ХПИ**](http://khpi-iip.mipk.kharkiv.edu/library/extent/os/ruprog/p14.html) - краткий обзор синтаксиса языка C<br/>
+[**OpenNET**](http://www.opennet.ru/docs/RUS/glibc/index.html) - справочное руководство по библиотеке языка C GNU glibc<br/>
 [freesource.info](http://freesource.info/wiki/Pravil%27nyjjPut%27Programmista?v=1agm&search=%CF%F0%E0%E2%E8%EB%FC%ED%FB%E9%20%EF%F3%F2%FC) - ресурс по программированию в ОС Linux с использованием языков C, Bash и стандартных сборочных утилит<br/>
 [RanMax/SysProg](https://github.com/RanMax/SysProg/wiki) - материалы проекта "Основы Linux & C"
