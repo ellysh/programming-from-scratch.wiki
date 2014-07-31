@@ -13,6 +13,8 @@
 ### [[ Основы языков программирования ]]
 [[ AutoIt ]], [[ C ]], [[ C++ | Cpp ]], [[ Java ]], [[ Python ]], [[ JavaScript ]], [`ещё`](Основы языков программирования)
 
+### [[ Операционные системы ]]
+
 ### [[ Онлайн курсы ]]
 [Hexlet](https://hexlet.org/), [Дистанционная подготовка по информатике](http://www.informatics.msk.ru/), [HTML Academy](http://htmlacademy.ru/), [CodeCademy](http://www.codecademy.com/), [Coursera](https://www.coursera.org/), [`ещё`](Онлайн курсы)
 
