@@ -14,6 +14,7 @@
 [[ AutoIt ]], [[ C ]], [[ C++ | Cpp ]], [[ Java ]], [[ Python ]], [[ JavaScript ]], [`ещё`](Основы языков программирования)
 
 ### [[ Операционные системы ]]
+[**UNИX Lectures CMC**](http://uneex.org/LecturesCMC), [**Linux Center**](http://www.linuxcenter.ru/lib/history/), [**Национальный Технический Университет Украины ХПИ**](http://khpi-iip.mipk.kharkiv.edu/library/extent/os/ruprog/index.html), [`еще`](Операционные системы)
 
 ### [[ Онлайн курсы ]]
 [Hexlet](https://hexlet.org/), [Дистанционная подготовка по информатике](http://www.informatics.msk.ru/), [HTML Academy](http://htmlacademy.ru/), [CodeCademy](http://www.codecademy.com/), [Coursera](https://www.coursera.org/), [`ещё`](Онлайн курсы)
