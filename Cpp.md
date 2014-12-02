@@ -6,6 +6,7 @@
 [**cplusplus.com**](http://www.cplusplus.com/) - англоязычный ресурс с подробной информацией по C++ и его стандартным библиотекам<br/>
 [**C++ FAQ**](http://www.parashift.com/c++-faq/index.html) - ответы на часто задаваемые вопросы по C++<br/>
 [**Linux Center**](http://www.linuxcenter.ru/lib/books/qt3/) - разработка графического интерфейса с помощью библиотеки Qt3<br/>
+[**Wikibooks**](http://en.wikibooks.org/wiki/Category:C%2B%2B_Programming) - сборник статей по С++<br/>
 
 ### Рекомендуемая литература
 1. Бьерн Страуструп, "Язык программирования С++" — ISBN 978-5-7989-0425-9
